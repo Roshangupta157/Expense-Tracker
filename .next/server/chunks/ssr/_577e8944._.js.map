@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/kesha/VS%20Code/Web%20Development/ShadCN/finance/app/%28auth%29/layout.js"],"sourcesContent":["import React from 'react'\r\n\r\nconst AuthLayout = ({children}) => {\r\n  return (\r\n    <div className='flex justify-center pt-35'>{children}</div>\r\n  )\r\n}\r\n\r\nexport default AuthLayout"],"names":[],"mappings":";;;;AAAA;;;AAEA,MAAM,aAAa,CAAC,EAAC,QAAQ,EAAC;IAC5B,qBACE,8OAAC;QAAI,WAAU;kBAA6B;;;;;;AAEhD;uCAEe","debugId":null}},
+    {"offset": {"line": 30, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/kesha/VS%20Code/Web%20Development/ShadCN/finance/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = require('../../module.compiled').vendored[\n  'react-rsc'\n].ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":";AAAAA,OAAOC,OAAO,GAAGC,QAAQ,4HAAyBC,QAAQ,CACxD,YACD,CAACC,kBAAkB","ignoreList":[0],"debugId":null}}]
+}

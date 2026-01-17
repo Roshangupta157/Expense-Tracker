@@ -1,0 +1,55 @@
+{
+  "sorted_middleware": [],
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge/chunks/_603a2f2b._.js",
+        "server/edge/chunks/node_modules_@arcjet_803d0656._.js",
+        "server/edge/chunks/node_modules_@arcjet_protocol_0c492877._.js",
+        "server/edge/chunks/node_modules_@arcjet_31526af1._.js",
+        "server/edge/chunks/node_modules_@clerk_shared_dist_7041d53c._.js",
+        "server/edge/chunks/node_modules_@clerk_backend_dist_0bec9097._.js",
+        "server/edge/chunks/node_modules_@clerk_nextjs_dist_esm_521d2976._.js",
+        "server/edge/chunks/node_modules_61d0daba._.js",
+        "server/edge/chunks/[root-of-the-server]__5e96eddc._.js",
+        "server/edge/chunks/edge-wrapper_ac1fa9ac.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "matchers": [
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/((?!_next|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|docx?|xlsx?|zip|webmanifest)).*){(\\\\.json)}?",
+          "originalSource": "/((?!_next|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|docx?|xlsx?|zip|webmanifest)).*)"
+        },
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/(api|trpc)(.*){(\\\\.json)}?",
+          "originalSource": "/(api|trpc)(.*)"
+        }
+      ],
+      "wasm": [
+        {
+          "name": "wasm_8069e__arcjet_analyze_wasm_wasm_arcjet_analyze_js_req_component_core2_325b988e",
+          "filePath": "server/edge/chunks/8069e_@arcjet_analyze-wasm_wasm_arcjet_analyze_js_req_component_core2_325b988e.wasm"
+        },
+        {
+          "name": "wasm_dd92d_modules__arcjet_analyze_wasm_wasm_arcjet_analyze_js_req_component_core_325b988e",
+          "filePath": "server/edge/chunks/dd92d_modules_@arcjet_analyze-wasm_wasm_arcjet_analyze_js_req_component_core_325b988e.wasm"
+        },
+        {
+          "name": "wasm_8069e__arcjet_analyze_wasm_wasm_arcjet_analyze_js_req_component_core3_325b988e",
+          "filePath": "server/edge/chunks/8069e_@arcjet_analyze-wasm_wasm_arcjet_analyze_js_req_component_core3_325b988e.wasm"
+        }
+      ],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "T2UJyj1rLyynKPHwpcE04wzYSZa26s5XX30+ZEqIF/g=",
+        "__NEXT_PREVIEW_MODE_ID": "1149ca14e053583d33cfba542be855c8",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "e7d33077e40a52834d85a4365eae93835d6774c240b9f9eb79613477f1002989",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "b9265cdb735b30b2bf14fa898099c8c230af50adab4d56f69ffcdbe7a915420d"
+      }
+    }
+  },
+  "instrumentation": null,
+  "functions": {}
+}

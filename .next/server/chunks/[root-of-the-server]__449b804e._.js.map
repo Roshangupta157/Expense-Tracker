@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 132, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/kesha/VS%20Code/Web%20Development/ShadCN/finance/lib/inngest/client.js"],"sourcesContent":["import { Inngest } from \"inngest\";\r\n\r\n// Create a client to send and receive events\r\nexport const inngest = new Inngest({ id: \"welth\", name: \"Welth\",\r\n    retryFunction: async (attempt) => ({\r\n        delay: Math.pow(2,attempt) * 1000,\r\n        maxAttempts: 2,\r\n    })\r\n });\r\n"],"names":[],"mappings":";;;AAAA;;AAGO,MAAM,UAAU,IAAI,kIAAA,CAAA,UAAO,CAAC;IAAE,IAAI;IAAS,MAAM;IACpD,eAAe,OAAO,UAAY,CAAC;YAC/B,OAAO,KAAK,GAAG,CAAC,GAAE,WAAW;YAC7B,aAAa;QACjB,CAAC;AACJ","debugId":null}},
+    {"offset": {"line": 151, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/kesha/VS%20Code/Web%20Development/ShadCN/finance/app/api/inngest/route.js"],"sourcesContent":["import { inngest } from \"@/lib/inngest/client\";\r\nimport { serve } from \"inngest/next\";\r\n\r\n// Create an API that serves zero functions\r\nexport const { GET, POST, PUT } = serve({\r\n  client: inngest,\r\n  functions: [\r\n    \r\n  ],\r\n});\r\n"],"names":[],"mappings":";;;;;AAAA;AACA;;;AAGO,MAAM,EAAE,GAAG,EAAE,IAAI,EAAE,GAAG,EAAE,GAAG,CAAA,GAAA,iIAAA,CAAA,QAAK,AAAD,EAAE;IACtC,QAAQ,0HAAA,CAAA,UAAO;IACf,WAAW,EAEV;AACH","debugId":null}}]
+}

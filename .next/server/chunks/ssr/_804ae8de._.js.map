@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/kesha/VS%20Code/Web%20Development/ShadCN/finance/app/%28main%29/transaction/_components/transaction-form.jsx"],"sourcesContent":["\"use client\"\r\n\r\nimport React from 'react'\r\n\r\nconst AddTransactionForm = () => {\r\n  return (\r\n    <div>AddTransactionForm</div>\r\n  )\r\n}\r\n\r\nexport default AddTransactionForm"],"names":[],"mappings":";;;;AAEA;AAFA;;;AAIA,MAAM,qBAAqB;IACzB,qBACE,8OAAC;kBAAI;;;;;;AAET;uCAEe","debugId":null}},
+    {"offset": {"line": 30, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/kesha/VS%20Code/Web%20Development/ShadCN/finance/node_modules/next/src/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = require('../../module.compiled').vendored[\n  'react-ssr'\n].ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":";AAAAA,OAAOC,OAAO,GAAGC,QAAQ,4HAAyBC,QAAQ,CACxD,YACD,CAACC,kBAAkB","ignoreList":[0],"debugId":null}}]
+}

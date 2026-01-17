@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 31, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/kesha/VS%20Code/Web%20Development/ShadCN/finance/app/%28main%29/dashboard/page.jsx"],"sourcesContent":["import React from 'react'\r\n\r\nconst Dashboard = () => {\r\n  return (\r\n    <div className='px-5'>\r\n        <h1 className='text-6xl font-bold gradient-title mb-5'>Dashboard</h1>\r\n    </div>\r\n  )\r\n}\r\n\r\nexport default Dashboard"],"names":[],"mappings":";;;;AAAA;;;AAEA,MAAM,YAAY;IAChB,qBACE,8OAAC;QAAI,WAAU;kBACX,cAAA,8OAAC;YAAG,WAAU;sBAAyC;;;;;;;;;;;AAG/D;uCAEe","debugId":null}}]
+}

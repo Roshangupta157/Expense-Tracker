@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 37, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/kesha/VS%20Code/Web%20Development/ShadCN/finance/app/%28main%29/dashboard/page.jsx"],"sourcesContent":["import React from 'react'\r\n\r\nfunction DashboardPage(){\r\n    \r\n}\r\n\r\nexport default Dashboard"],"names":[],"mappings":";;;AAAA;;AAEA,SAAS,iBAET;uCAEe","debugId":null}}]
+}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 31, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/kesha/VS%20Code/Web%20Development/ShadCN/finance/app/%28main%29/transaction/create/page.jsx"],"sourcesContent":["import React from 'react'\r\n\r\nconst AddTransactionPage = async () => {\r\n\r\n    const accounts = await getUser\r\n\r\n  return (\r\n    <div>AddTransactionPage</div>\r\n  )\r\n}\r\n\r\nexport default AddTransactionPage"],"names":[],"mappings":";;;;AAAA;;;AAEA,MAAM,qBAAqB;IAEvB,MAAM,WAAW,MAAM;IAEzB,qBACE,8OAAC;kBAAI;;;;;;AAET;uCAEe","debugId":null}}]
+}

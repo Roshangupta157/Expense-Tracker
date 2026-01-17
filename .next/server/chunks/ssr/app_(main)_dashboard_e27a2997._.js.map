@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/kesha/VS%20Code/Web%20Development/ShadCN/finance/app/%28main%29/dashboard/page.jsx"],"sourcesContent":["import React from 'react'\r\n\r\nfunction DashboardPage(){\r\n    return <div className='px-5'>Page</div>\r\n}\r\n\r\nexport default DashboardPage"],"names":[],"mappings":";;;;AAAA;;;AAEA,SAAS;IACL,qBAAO,8OAAC;QAAI,WAAU;kBAAO;;;;;;AACjC;uCAEe","debugId":null}},
+    {"offset": {"line": 31, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/kesha/VS%20Code/Web%20Development/ShadCN/finance/app/%28main%29/dashboard/layout.js"],"sourcesContent":["import React, { Suspense } from 'react'\r\nimport DashboardPage from './page';\r\nim\r\n\r\nconst DashboardLayout = () => {\r\n  return (\r\n    <div className='px-5'>\r\n        <h1 className='text-6xl font-bold gradient-title mb-5'>Dashboard</h1>\r\n        <Suspense fallback={<BarLoader/>}>\r\n            <DashboardPage/>\r\n        </Suspense>\r\n    </div>\r\n  )\r\n}\r\n\r\nexport default DashboardLayout;"],"names":[],"mappings":";;;;AAAA;AACA;;;;AACA;AAEA,MAAM,kBAAkB;IACtB,qBACE,8OAAC;QAAI,WAAU;;0BACX,8OAAC;gBAAG,WAAU;0BAAyC;;;;;;0BACvD,8OAAC,qMAAA,CAAA,WAAQ;gBAAC,wBAAU,8OAAC;;;;;0BACjB,cAAA,8OAAC,qIAAA,CAAA,UAAa;;;;;;;;;;;;;;;;AAI1B;uCAEe","debugId":null}}]
+}

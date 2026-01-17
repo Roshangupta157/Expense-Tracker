@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 31, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/kesha/VS%20Code/Web%20Development/ShadCN/finance/app/%28main%29/account/%5Bid%5D/page.jsx"],"sourcesContent":["import React from 'react'\r\n\r\nconst AccountsPage = ({params}) => {\r\n    cosnt\r\n\r\n  return (\r\n    <div>{params.id}</div>\r\n  )\r\n}\r\n\r\nexport default AccountsPage "],"names":[],"mappings":";;;;AAAA;;;AAEA,MAAM,eAAe,CAAC,EAAC,MAAM,EAAC;IAC1B;IAEF,qBACE,8OAAC;kBAAK,OAAO,EAAE;;;;;;AAEnB;uCAEe","debugId":null}}]
+}
